@@ -10,6 +10,8 @@ Built on LangGraph's **ReAct** framework, powered by **Groq + Llama 3.3-70b**, a
 
 ## Demo
 
+https://github.com/user-attachments/assets/9624cdc1-e93d-4800-b756-f0cc0be64c13
+
 
 
 ---
